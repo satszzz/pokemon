@@ -8,6 +8,7 @@ A responsive Pokémon Search Application built using HTML, CSS, JavaScript, and 
 
 ---
 
+
 ## ✨ Features
 
 - 🔍 Search Pokémon by name
