@@ -2,7 +2,6 @@
 
 A responsive Pokémon Search Application built using HTML, CSS, JavaScript, and PokéAPI. Users can search for Pokémon and instantly view details such as image, height, weight, and type.
 
-
 🔗 **Live Demo:** https://satszzz-pokemon.netlify.app
 
 👨‍💻 **Developed by:** Satheeswaran B
